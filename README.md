@@ -23,13 +23,6 @@
 
 </div>
 
-## Currently Studying
-
-- Spring Boot 기반 API 설계
-- JPA와 영속성 컨텍스트 이해
-- 예외 처리, 계층 분리, 클린 코드
-- 데이터베이스 설계와 SQL 최적화 기초
-
 ## GitHub Stats
 
 <div align="center">
