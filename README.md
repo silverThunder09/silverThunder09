@@ -31,9 +31,3 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=silverThunder09&layout=compact&theme=transparent&hide_border=true)
 
 </div>
-
-<div align="center">
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
-
-</div>
