@@ -27,8 +27,8 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=silverThunder09&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&v=2026-05-19)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=silverThunder09&layout=compact&theme=transparent&hide_border=true&v=2026-05-19)
+[![silverThunder09's GitHub stats](https://github-readme-stats.vercel.app/api?username=silverThunder09&show_icons=true&theme=vue&hide_border=true)](https://github.com/silverThunder09)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=silverThunder09&layout=compact&theme=vue&hide_border=true)](https://github.com/silverThunder09)
 
 </div>
 
